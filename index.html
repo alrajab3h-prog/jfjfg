@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدي المعرفة - اختبر معلوماتك</title>
+    <meta name="description" content="موقع وتطبيق لأسئلة ثقافية متنوعة. اختبر معلوماتك وتحدى نفسك في مجالات متعددة.">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="app-container">
+        <!-- Start Screen -->
+        <section id="start-screen" class="screen active">
+            <div class="glass-panel">
+                <div class="icon-container">
+                    💡
+                </div>
+                <h1>تحدي المعرفة</h1>
+                <p>مرحباً بك في أضخم وأشمل موقع للأسئلة الثقافية المتنوعة. اختبر معلوماتك وتحدى نفسك الآن!</p>
+                <button id="start-btn" class="primary-btn">
+                    <span>ابدأ الاختبار الآن</span>
+                    <svg viewBox="0 0 24 24" fill="none" class="btn-icon"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen">
+            <div class="glass-panel quiz-panel">
+                <div class="quiz-header">
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <div class="quiz-stats">
+                        <span class="question-count">السؤال <span id="current-q-num">1</span> من <span id="total-q-num">10</span></span>
+                        <span class="score-display">النقاط: <span id="score">0</span></span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="question-text" class="question-text">جاري تحميل السؤال...</h2>
+                </div>
+
+                <div id="options-container" class="options-container">
+                    <!-- Options injected by JS -->
+                </div>
+                
+                <div class="quiz-footer">
+                    <button id="next-btn" class="secondary-btn hidden">السؤال التالي</button>
+                    <button id="quit-btn" class="secondary-btn quit-btn" style="margin-left: auto;">خروج</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen">
+            <div class="glass-panel result-panel">
+                <div class="trophy-icon">🏆</div>
+                <h2>انتهى الاختبار!</h2>
+                <div class="score-card">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-total">/ <span id="final-total">10</span></span>
+                    </div>
+                </div>
+                <p id="result-message" class="result-message">أداء ممتاز!</p>
+                <div class="result-actions">
+                    <button id="restart-btn" class="primary-btn">إعادة الاختبار</button>
+                    <button id="home-btn" class="secondary-btn">الرئيسية</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
